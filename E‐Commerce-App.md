@@ -1,0 +1,1 @@
+This is the e-commerce app with firebase Rest Api Authentication and contextApi to manageCart items and worked with react-router-dom for navigating to multiple pages 
